@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "891077079308",
+    "project_id": "ai-english-learning",
+    "storage_bucket": "ai-english-learning.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891077079308:android:84cdf59d9f019f5aee5929",
+        "android_client_info": {
+          "package_name": "com.example.ai_english_learning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIddL1fEblx1GOVUdTq510edSfF0-uV7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891077079308:android:abff6081b3461e24ee5929",
+        "android_client_info": {
+          "package_name": "com.example.cineaudio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIddL1fEblx1GOVUdTq510edSfF0-uV7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
